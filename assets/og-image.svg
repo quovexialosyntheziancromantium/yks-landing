@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">OG Image Yer Tutucu</title>
+  <desc id="desc">Marka ve başlık için Open Graph yer tutucu</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#0ea5e9"/>
+      <stop offset="1" stop-color="#22d3ee"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect x="60" y="60" width="1080" height="510" rx="24" fill="rgba(255,255,255,.12)"/>
+  <text x="80" y="200" font-family="system-ui, Arial" font-size="72" fill="#fff" font-weight="700">YKS Çalışma Uygulaması</text>
+  <text x="80" y="280" font-family="system-ui, Arial" font-size="36" fill="#e0f2fe">Odaklan, Planla, Başar</text>
+</svg>
+

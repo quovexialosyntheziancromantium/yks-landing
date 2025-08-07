@@ -1,0 +1,38 @@
+/* Basic reset */
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji"; color: #1f2937; background: #ffffff; line-height: 1.5; }
+img { max-width: 100%; height: auto; display: block; }
+a { color: #0ea5e9; text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+.container { width: min(1100px, 92%); margin-inline: auto; }
+.grid { display: grid; gap: 1.5rem; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
+
+.site-header { position: sticky; top: 0; background: #ffffffcc; backdrop-filter: blur(8px); border-bottom: 1px solid #e5e7eb; }
+.site-header .container { display: flex; align-items: center; justify-content: space-between; padding: 0.75rem 0; }
+.brand { font-weight: 700; font-size: 1.125rem; color: #111827; }
+.nav a { margin-left: 1rem; color: #374151; }
+
+.hero { padding: 4rem 0 2rem; background: linear-gradient(180deg, #f8fafc 0%, #ffffff 100%); }
+.hero .container { display: grid; align-items: center; gap: 2rem; grid-template-columns: repeat(auto-fit, minmax(280px,1fr)); }
+.hero__content h1 { font-size: clamp(2rem, 2.4rem, 3rem); margin: 0 0 0.5rem; }
+.hero__content p { color: #4b5563; margin: 0 0 1rem; max-width: 40ch; }
+
+.features { padding: 2rem 0 3rem; }
+.card { border: 1px solid #e5e7eb; border-radius: 0.75rem; padding: 1rem; background: #fff; box-shadow: 0 1px 2px rgba(0,0,0,0.04); }
+
+.cta { padding: 2rem 0 4rem; background: #f9fafb; }
+.cta__form { display: grid; grid-template-columns: 1fr auto; gap: 0.5rem; align-items: end; max-width: 520px; }
+.cta__form label { grid-column: 1 / -1; font-size: 0.9rem; color: #374151; }
+.cta__form input { padding: 0.7rem 0.9rem; border: 1px solid #d1d5db; border-radius: 0.5rem; }
+
+.btn { display: inline-block; padding: 0.7rem 1rem; border-radius: 0.5rem; border: 1px solid transparent; cursor: pointer; font-weight: 600; }
+.btn-primary { background: #0ea5e9; color: white; }
+.btn-primary:hover { background: #0284c7; }
+
+.site-footer { border-top: 1px solid #e5e7eb; padding: 1.25rem 0; color: #6b7280; }
+
+/* Accessibility */
+:focus-visible { outline: 3px solid #0ea5e9; outline-offset: 2px; }
+

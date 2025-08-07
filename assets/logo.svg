@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="112" height="32" viewBox="0 0 112 32" role="img" aria-labelledby="title desc">
+  <title id="title">YKS Uygulaması Logo</title>
+  <desc id="desc">Basit metin tabanlı logo yer tutucu</desc>
+  <rect width="112" height="32" rx="6" fill="#0ea5e9"/>
+  <text x="56" y="21" text-anchor="middle" font-family="system-ui, Arial" font-size="16" fill="#fff">YKS</text>
+</svg>
+
